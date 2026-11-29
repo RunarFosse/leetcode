@@ -1032,6 +1032,7 @@ All problems are tried solving in the most optimal way possible.
  | [paths-in-matrix-whose-sum-is-divisible-by-k.py](Hard/paths-in-matrix-whose-sum-is-divisible-by-k.py) | O(mnk) | O(nk) | <a href="https://leetcode.com/problems/paths-in-matrix-whose-sum-is-divisible-by-k/" target="_blank">Link</a>
  | [perfect-rectangle.py](Hard/perfect-rectangle.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/perfect-rectangle/" target="_blank">Link</a>
  | [poor-pigs.py](Hard/poor-pigs.py) | O(1) | O(1) | <a href="https://leetcode.com/problems/poor-pigs/" target="_blank">Link</a>
+ | [process-restricted-friend-requests.py](Hard/process-restricted-friend-requests.py) | O(n + mlog n + k) | O(n + m + k) | <a href="https://leetcode.com/problems/process-restricted-friend-requests/" target="_blank">Link</a>
  | [process-string-with-special-operations-ii.py](Hard/process-string-with-special-operations-ii.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/process-string-with-special-operations-ii/" target="_blank">Link</a>
  | [put-marbles-in-bags.py](Hard/put-marbles-in-bags.py) | O(nlog n) | O(n) | <a href="https://leetcode.com/problems/put-marbles-in-bags/" target="_blank">Link</a>
  | [rearranging-fruits.py](Hard/rearranging-fruits.py) | O(nlog n) | O(n) | <a href="https://leetcode.com/problems/rearranging-fruits/" target="_blank">Link</a>
@@ -1076,4 +1077,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Tue Nov 24 18:31:13 UTC 2026.
+Latest push from RunarFosse: Sun Nov 29 17:22:02 UTC 2026.
