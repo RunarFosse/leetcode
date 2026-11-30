@@ -624,6 +624,7 @@ All problems are tried solving in the most optimal way possible.
  | [maximum-number-of-fish-in-a-grid.py](Medium/maximum-number-of-fish-in-a-grid.py) | O(mn) | O(m + n) | <a href="https://leetcode.com/problems/maximum-number-of-fish-in-a-grid/" target="_blank">Link</a>
  | [maximum-number-of-integers-to-choose-from-a-range-i.py](Medium/maximum-number-of-integers-to-choose-from-a-range-i.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/" target="_blank">Link</a>
  | [maximum-number-of-items-from-sale-i.py](Medium/maximum-number-of-items-from-sale-i.py) | O(nm + klog k) | O(m + k) | <a href="https://leetcode.com/problems/maximum-number-of-items-from-sale-i/" target="_blank">Link</a>
+ | [maximum-number-of-items-from-sale-ii.py](Medium/maximum-number-of-items-from-sale-ii.py) | O(nlog n) | O(n) | <a href="https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/" target="_blank">Link</a>
  | [maximum-number-of-jumps-to-reach-the-last-index.py](Medium/maximum-number-of-jumps-to-reach-the-last-index.py) | O(n^2) | O(n) | <a href="https://leetcode.com/problems/maximum-number-of-jumps-to-reach-the-last-index/" target="_blank">Link</a>
  | [maximum-number-of-moves-in-a-grid.py](Medium/maximum-number-of-moves-in-a-grid.py) | O(mn) | O(mn) | <a href="https://leetcode.com/problems/maximum-number-of-moves-in-a-grid/" target="_blank">Link</a>
  | [maximum-number-of-operations-to-move-ones-to-the-end.py](Medium/maximum-number-of-operations-to-move-ones-to-the-end.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/maximum-number-of-operations-to-move-ones-to-the-end/" target="_blank">Link</a>
@@ -1079,4 +1080,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Mon Nov 30 20:55:25 UTC 2026.
+Latest push from RunarFosse: Mon Nov 30 21:19:25 UTC 2026.
