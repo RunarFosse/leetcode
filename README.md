@@ -874,6 +874,7 @@ All problems are tried solving in the most optimal way possible.
  | [twisted-mirror-path-count.py](Medium/twisted-mirror-path-count.py) | O(mn) | O(n) | <a href="https://leetcode.com/problems/twisted-mirror-path-count/" target="_blank">Link</a>
  | [two-best-non-overlapping-events.py](Medium/two-best-non-overlapping-events.py) | O(nlog n) | O(n) | <a href="https://leetcode.com/problems/two-best-non-overlapping-events/" target="_blank">Link</a>
  | [ugly-number-ii.py](Medium/ugly-number-ii.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/ugly-number-ii/" target="_blank">Link</a>
+ | [ugly-number-iii.py](Medium/ugly-number-iii.py) | O(log n + log a + log b + log c) | O(1) | <a href="https://leetcode.com/problems/ugly-number-iii/" target="_blank">Link</a>
  | [unique-length-3-palindromic-subsequences.py](Medium/unique-length-3-palindromic-subsequences.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/unique-length-3-palindromic-subsequences/" target="_blank">Link</a>
  | [unique-paths-ii.py](Medium/unique-paths-ii.py) | O(mn) | O(mn) | <a href="https://leetcode.com/problems/unique-paths-ii/" target="_blank">Link</a>
  | [unique-paths.py](Medium/unique-paths.py) | O(mn) | O(mn) | <a href="https://leetcode.com/problems/unique-paths/" target="_blank">Link</a>
@@ -1080,4 +1081,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Mon Nov 30 21:19:25 UTC 2026.
+Latest push from RunarFosse: Tue Dec  1 18:57:59 UTC 2026.
