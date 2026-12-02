@@ -823,6 +823,7 @@ All problems are tried solving in the most optimal way possible.
  | [smallest-palindromic-rearrangement-i.py](Medium/smallest-palindromic-rearrangement-i.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/smallest-palindromic-rearrangement-i/" target="_blank">Link</a>
  | [smallest-stable-index-ii.py](Medium/smallest-stable-index-ii.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/smallest-stable-index-ii/" target="_blank">Link</a>
  | [smallest-string-starting-from-leaf.py](Medium/smallest-string-starting-from-leaf.py) | O(nlog n) | O(nlog n) | <a href="https://leetcode.com/problems/smallest-string-starting-from-leaf/" target="_blank">Link</a>
+ | [smallest-string-with-swaps.py](Medium/smallest-string-with-swaps.py) | O(m + nlog n) | O(n) | <a href="https://leetcode.com/problems/smallest-string-with-swaps/" target="_blank">Link</a>
  | [smallest-subarrays-with-maximum-bitwise-or.py](Medium/smallest-subarrays-with-maximum-bitwise-or.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/smallest-subarrays-with-maximum-bitwise-or/" target="_blank">Link</a>
  | [smallest-subsequence-of-distinct-characters.py](Medium/smallest-subsequence-of-distinct-characters.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/smallest-subsequence-of-distinct-characters/" target="_blank">Link</a>
  | [smallest-subtree-with-all-the-deepest-nodes.py](Medium/smallest-subtree-with-all-the-deepest-nodes.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/smallest-subtree-with-all-the-deepest-nodes/" target="_blank">Link</a>
@@ -1081,4 +1082,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Tue Dec  1 18:57:59 UTC 2026.
+Latest push from RunarFosse: Wed Dec  2 21:04:52 UTC 2026.
