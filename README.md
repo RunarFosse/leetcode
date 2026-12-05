@@ -1058,6 +1058,7 @@ All problems are tried solving in the most optimal way possible.
  | [sliding-window-maximum.py](Hard/sliding-window-maximum.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/sliding-window-maximum/" target="_blank">Link</a>
  | [smallest-divisible-digit-product-ii.py](Hard/smallest-divisible-digit-product-ii.py) | O(nlog t) | O(n) | <a href="https://leetcode.com/problems/smallest-divisible-digit-product-ii/" target="_blank">Link</a>
  | [smallest-palindromic-rearrangement-ii.py](Hard/smallest-palindromic-rearrangement-ii.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/" target="_blank">Link</a>
+ | [sort-items-by-groups-respecting-dependencies.py](Hard/sort-items-by-groups-respecting-dependencies.py) | O(n + k) | O(n + k) | <a href="https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/" target="_blank">Link</a>
  | [sorted-gcd-pair-queries.py](Hard/sorted-gcd-pair-queries.py) | O(n + (m + k)log k) | O(m + k) | <a href="https://leetcode.com/problems/sorted-gcd-pair-queries/" target="_blank">Link</a>
  | [special-binary-string.py](Hard/special-binary-string.py) | O(n^2log n) | O(n) | <a href="https://leetcode.com/problems/special-binary-string/" target="_blank">Link</a>
  | [stone-game-iii.py](Hard/stone-game-iii.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/stone-game-iii/" target="_blank">Link</a>
@@ -1084,4 +1085,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sat Dec  5 07:53:55 UTC 2026.
+Latest push from RunarFosse: Sat Dec  5 08:20:00 UTC 2026.
