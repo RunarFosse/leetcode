@@ -793,6 +793,7 @@ All problems are tried solving in the most optimal way possible.
  | [reordered-power-of-2.py](Medium/reordered-power-of-2.py) | O(log n) | O(1) | <a href="https://leetcode.com/problems/reordered-power-of-2/" target="_blank">Link</a>
  | [replace-words.py](Medium/replace-words.py) | O(mn) | O(mn) | <a href="https://leetcode.com/problems/replace-words/" target="_blank">Link</a>
  | [restore-the-array-from-adjacent-pairs.py](Medium/restore-the-array-from-adjacent-pairs.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/restore-the-array-from-adjacent-pairs/" target="_blank">Link</a>
+ | [resulting-string-after-adjacent-removals.py](Medium/resulting-string-after-adjacent-removals.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/resulting-string-after-adjacent-removals/" target="_blank">Link</a>
  | [reveal-cards-in-increasing-order.py](Medium/reveal-cards-in-increasing-order.py) | O(nlog n) | O(n) | <a href="https://leetcode.com/problems/reveal-cards-in-increasing-order/" target="_blank">Link</a>
  | [reverse-integer.py](Medium/reverse-integer.py) | O(log n) | O(1) | <a href="https://leetcode.com/problems/reverse-integer/" target="_blank">Link</a>
  | [reverse-odd-levels-of-binary-tree.py](Medium/reverse-odd-levels-of-binary-tree.py) | O(n) | O(log n) | <a href="https://leetcode.com/problems/reverse-odd-levels-of-binary-tree/" target="_blank">Link</a>
@@ -1083,4 +1084,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Fri Dec  4 06:28:05 UTC 2026.
+Latest push from RunarFosse: Sat Dec  5 07:53:55 UTC 2026.
