@@ -794,6 +794,7 @@ All problems are tried solving in the most optimal way possible.
  | [removing-minimum-and-maximum-from-array.py](Medium/removing-minimum-and-maximum-from-array.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/removing-minimum-and-maximum-from-array/" target="_blank">Link</a>
  | [reorder-list.py](Medium/reorder-list.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/reorder-list/" target="_blank">Link</a>
  | [reordered-power-of-2.py](Medium/reordered-power-of-2.py) | O(log n) | O(1) | <a href="https://leetcode.com/problems/reordered-power-of-2/" target="_blank">Link</a>
+ | [replace-elements-in-an-array.py](Medium/replace-elements-in-an-array.py) | O(m + n) | O(n) | <a href="https://leetcode.com/problems/replace-elements-in-an-array/" target="_blank">Link</a>
  | [replace-words.py](Medium/replace-words.py) | O(mn) | O(mn) | <a href="https://leetcode.com/problems/replace-words/" target="_blank">Link</a>
  | [restore-the-array-from-adjacent-pairs.py](Medium/restore-the-array-from-adjacent-pairs.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/restore-the-array-from-adjacent-pairs/" target="_blank">Link</a>
  | [resulting-string-after-adjacent-removals.py](Medium/resulting-string-after-adjacent-removals.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/resulting-string-after-adjacent-removals/" target="_blank">Link</a>
@@ -1088,4 +1089,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sun Dec 13 09:55:44 UTC 2026.
+Latest push from RunarFosse: Sun Dec 13 10:07:52 UTC 2026.
