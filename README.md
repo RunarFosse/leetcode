@@ -972,6 +972,7 @@ All problems are tried solving in the most optimal way possible.
  | [longest-substring-of-one-repeating-character.py](Hard/longest-substring-of-one-repeating-character.py) | O((m + n)log n) | O(n) | <a href="https://leetcode.com/problems/longest-substring-of-one-repeating-character/" target="_blank">Link</a>
  | [longest-valid-parentheses.py](Hard/longest-valid-parentheses.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/longest-valid-parentheses/" target="_blank">Link</a>
  | [making-a-large-island.py](Hard/making-a-large-island.py) | O(mn) | O(mn) | <a href="https://leetcode.com/problems/making-a-large-island/" target="_blank">Link</a>
+ | [match-substring-after-replacement.py](Hard/match-substring-after-replacement.py) | O(n * ceil(m / w)) | O(ceil(m / w)) | <a href="https://leetcode.com/problems/match-substring-after-replacement/" target="_blank">Link</a>
  | [max-dot-product-of-two-subsequences.py](Hard/max-dot-product-of-two-subsequences.py) | O(nm) | O(nm) | <a href="https://leetcode.com/problems/max-dot-product-of-two-subsequences/" target="_blank">Link</a>
  | [maximal-rectangle.py](Hard/maximal-rectangle.py) | O(mn) | O(n) | <a href="https://leetcode.com/problems/maximal-rectangle/" target="_blank">Link</a>
  | [maximize-active-section-with-trade-ii.py](Hard/maximize-active-section-with-trade-ii.py) | O(mlog n + n) | O(m + n) | <a href="https://leetcode.com/problems/maximize-active-section-with-trade-ii/" target="_blank">Link</a>
@@ -1091,4 +1092,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sun Dec 13 10:46:46 UTC 2026.
+Latest push from RunarFosse: Sun Dec 13 13:52:31 UTC 2026.
