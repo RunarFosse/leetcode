@@ -660,6 +660,7 @@ All problems are tried solving in the most optimal way possible.
  | [minimum-amount-of-time-to-collect-garbage.py](Medium/minimum-amount-of-time-to-collect-garbage.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/minimum-amount-of-time-to-collect-garbage/" target="_blank">Link</a>
  | [minimum-array-end.py](Medium/minimum-array-end.py) | O(log n) | O(1) | <a href="https://leetcode.com/problems/minimum-array-end/" target="_blank">Link</a>
  | [minimum-ascii-delete-sum-for-two-strings.py](Medium/minimum-ascii-delete-sum-for-two-strings.py) | O(mn) | O(mn) | <a href="https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/" target="_blank">Link</a>
+ | [minimum-average-difference.py](Medium/minimum-average-difference.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/minimum-average-difference/" target="_blank">Link</a>
  | [minimum-cost-for-tickets.py](Medium/minimum-cost-for-tickets.py) | O(n^2) | O(n) | <a href="https://leetcode.com/problems/minimum-cost-for-tickets/" target="_blank">Link</a>
  | [minimum-cost-path-with-edge-reversals.py](Medium/minimum-cost-path-with-edge-reversals.py) | O((m + n)log n) | O(m + n) | <a href="https://leetcode.com/problems/minimum-cost-path-with-edge-reversals/" target="_blank">Link</a>
  | [minimum-cost-to-acquire-required-items.py](Medium/minimum-cost-to-acquire-required-items.py) | O(1) | O(1) | <a href="https://leetcode.com/problems/minimum-cost-to-acquire-required-items/" target="_blank">Link</a>
@@ -1090,4 +1091,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sun Dec 13 10:24:53 UTC 2026.
+Latest push from RunarFosse: Sun Dec 13 10:46:46 UTC 2026.
