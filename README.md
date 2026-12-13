@@ -254,6 +254,7 @@ All problems are tried solving in the most optimal way possible.
  | [remove-element.py](Easy/remove-element.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/remove-element/" target="_blank">Link</a>
  | [remove-linked-list-elements.py](Easy/remove-linked-list-elements.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/remove-linked-list-elements/" target="_blank">Link</a>
  | [remove-outermost-parentheses.py](Easy/remove-outermost-parentheses.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/remove-outermost-parentheses/" target="_blank">Link</a>
+ | [replace-all-digits-with-characters.py](Easy/replace-all-digits-with-characters.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/replace-all-digits-with-characters/" target="_blank">Link</a>
  | [reverse-bits.py](Easy/reverse-bits.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/reverse-bits/" target="_blank">Link</a>
  | [reverse-degree-of-a-string.py](Easy/reverse-degree-of-a-string.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/reverse-degree-of-a-string/" target="_blank">Link</a>
  | [reverse-linked-list.py](Easy/reverse-linked-list.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/reverse-linked-list/" target="_blank">Link</a>
@@ -685,6 +686,7 @@ All problems are tried solving in the most optimal way possible.
  | [minimum-number-of-changes-to-make-binary-string-beautiful.py](Medium/minimum-number-of-changes-to-make-binary-string-beautiful.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/" target="_blank">Link</a>
  | [minimum-number-of-days-to-make-m-bouquets.py](Medium/minimum-number-of-days-to-make-m-bouquets.py) | O(nlog a) | O(1) | <a href="https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/" target="_blank">Link</a>
  | [minimum-number-of-flips-to-make-the-binary-string-alternating.py](Medium/minimum-number-of-flips-to-make-the-binary-string-alternating.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/minimum-number-of-flips-to-make-the-binary-string-alternating/" target="_blank">Link</a>
+ | [minimum-number-of-food-buckets-to-feed-the-hamsters.py](Medium/minimum-number-of-food-buckets-to-feed-the-hamsters.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/" target="_blank">Link</a>
  | [minimum-number-of-operations-to-make-all-array-elements-equal-to-1.py](Medium/minimum-number-of-operations-to-make-all-array-elements-equal-to-1.py) | O(n^2log k) | O(1) | <a href="https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/" target="_blank">Link</a>
  | [minimum-number-of-operations-to-make-array-empty.py](Medium/minimum-number-of-operations-to-make-array-empty.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/minimum-number-of-operations-to-make-array-empty/" target="_blank">Link</a>
  | [minimum-number-of-operations-to-make-array-xor-equal-to-k.py](Medium/minimum-number-of-operations-to-make-array-xor-equal-to-k.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/minimum-number-of-operations-to-make-array-xor-equal-to-k/" target="_blank">Link</a>
@@ -1085,4 +1087,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sat Dec  5 08:20:00 UTC 2026.
+Latest push from RunarFosse: Sun Dec 13 09:39:52 UTC 2026.
