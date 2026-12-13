@@ -856,6 +856,7 @@ All problems are tried solving in the most optimal way possible.
  | [subarray-product-less-than-k.py](Medium/subarray-product-less-than-k.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/subarray-product-less-than-k/" target="_blank">Link</a>
  | [subarray-sum-equals-k.py](Medium/subarray-sum-equals-k.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/subarray-sum-equals-k/" target="_blank">Link</a>
  | [subarray-sums-divisible-by-k.py](Medium/subarray-sums-divisible-by-k.py) | O(n) | O(k) | <a href="https://leetcode.com/problems/subarray-sums-divisible-by-k/" target="_blank">Link</a>
+ | [subsequence-after-one-replacement.py](Medium/subsequence-after-one-replacement.py) | O(m + n) | O(1) | <a href="https://leetcode.com/problems/subsequence-after-one-replacement/" target="_blank">Link</a>
  | [subsets-ii.py](Medium/subsets-ii.py) | O(n2^n) | O(n2^n) | <a href="https://leetcode.com/problems/subsets-ii/" target="_blank">Link</a>
  | [subsets.py](Medium/subsets.py) | O(n2^n) | O(n2^n) | <a href="https://leetcode.com/problems/subsets/" target="_blank">Link</a>
  | [successful-pairs-of-spells-and-potions.py](Medium/successful-pairs-of-spells-and-potions.py) | O((m + n)log m) | O(m + n) | <a href="https://leetcode.com/problems/successful-pairs-of-spells-and-potions/" target="_blank">Link</a>
@@ -1089,4 +1090,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sun Dec 13 10:07:52 UTC 2026.
+Latest push from RunarFosse: Sun Dec 13 10:24:53 UTC 2026.
