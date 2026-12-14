@@ -923,6 +923,7 @@ All problems are tried solving in the most optimal way possible.
  | [check-if-there-is-a-valid-parentheses-string-path.py](Hard/check-if-there-is-a-valid-parentheses-string-path.py) | O(mn(m + n)) | O(n(m + n)) | <a href="https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/" target="_blank">Link</a>
  | [cherry-pickup-ii.py](Hard/cherry-pickup-ii.py) | O(mn^2) | O(mn^2) | <a href="https://leetcode.com/problems/cherry-pickup-ii/" target="_blank">Link</a>
  | [constrained-subsequence-sum.py](Hard/constrained-subsequence-sum.py) | O(n) | O(k) | <a href="https://leetcode.com/problems/constrained-subsequence-sum/" target="_blank">Link</a>
+ | [count-fertile-pyramids-in-a-land.py](Hard/count-fertile-pyramids-in-a-land.py) | O(mn) | O(n) | <a href="https://leetcode.com/problems/count-fertile-pyramids-in-a-land/" target="_blank">Link</a>
  | [count-good-triplets-in-an-array.py](Hard/count-good-triplets-in-an-array.py) | O(nlog n) | O(n) | <a href="https://leetcode.com/problems/count-good-triplets-in-an-array/" target="_blank">Link</a>
  | [count-non-decreasing-subarrays-after-k-operations.py](Hard/count-non-decreasing-subarrays-after-k-operations.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/" target="_blank">Link</a>
  | [count-subarrays-with-fixed-bounds.py](Hard/count-subarrays-with-fixed-bounds.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/count-subarrays-with-fixed-bounds/" target="_blank">Link</a>
@@ -1092,4 +1093,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sun Dec 13 13:52:31 UTC 2026.
+Latest push from RunarFosse: Mon Dec 14 20:07:35 UTC 2026.
