@@ -575,6 +575,7 @@ All problems are tried solving in the most optimal way possible.
  | [longest-ideal-subsequence.py](Medium/longest-ideal-subsequence.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/longest-ideal-subsequence/" target="_blank">Link</a>
  | [longest-increasing-subsequence.py](Medium/longest-increasing-subsequence.py) | O(nlog n) | O(1) | <a href="https://leetcode.com/problems/longest-increasing-subsequence/" target="_blank">Link</a>
  | [longest-nice-subarray.py](Medium/longest-nice-subarray.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/longest-nice-subarray/" target="_blank">Link</a>
+ | [longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](Medium/longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/" target="_blank">Link</a>
  | [longest-palindrome-by-concatenating-two-letter-words.py](Medium/longest-palindrome-by-concatenating-two-letter-words.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/longest-palindrome-by-concatenating-two-letter-words/" target="_blank">Link</a>
  | [longest-palindromic-substring.py](Medium/longest-palindromic-substring.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/longest-palindromic-substring/" target="_blank">Link</a>
  | [longest-square-streak-in-an-array.py](Medium/longest-square-streak-in-an-array.py) | O(nlog n) | O(n) | <a href="https://leetcode.com/problems/longest-square-streak-in-an-array/" target="_blank">Link</a>
@@ -1095,4 +1096,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sat Dec 19 09:03:09 UTC 2026.
+Latest push from RunarFosse: Sat Dec 19 09:57:19 UTC 2026.
