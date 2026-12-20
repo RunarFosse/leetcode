@@ -869,6 +869,7 @@ All problems are tried solving in the most optimal way possible.
  | [sum-of-gcd-of-formed-pairs.py](Medium/sum-of-gcd-of-formed-pairs.py) | O(n(log n + log m)) | O(n) | <a href="https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/" target="_blank">Link</a>
  | [sum-of-square-numbers.py](Medium/sum-of-square-numbers.py) | O(sqrt(c)) | O(1) | <a href="https://leetcode.com/problems/sum-of-square-numbers/" target="_blank">Link</a>
  | [sum-of-subarray-minimums.py](Medium/sum-of-subarray-minimums.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/sum-of-subarray-minimums/" target="_blank">Link</a>
+ | [sum-of-subarray-ranges.py](Medium/sum-of-subarray-ranges.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/sum-of-subarray-ranges/" target="_blank">Link</a>
  | [sum-root-to-leaf-numbers.py](Medium/sum-root-to-leaf-numbers.py) | O(n) | O(log n) | <a href="https://leetcode.com/problems/sum-root-to-leaf-numbers/" target="_blank">Link</a>
  | [swap-nodes-in-pairs.py](Medium/swap-nodes-in-pairs.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/swap-nodes-in-pairs/" target="_blank">Link</a>
  | [take-k-of-each-character-from-left-and-right.py](Medium/take-k-of-each-character-from-left-and-right.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/take-k-of-each-character-from-left-and-right/" target="_blank">Link</a>
@@ -1096,4 +1097,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sat Dec 19 09:57:19 UTC 2026.
+Latest push from RunarFosse: Sun Dec 20 08:58:19 UTC 2026.
