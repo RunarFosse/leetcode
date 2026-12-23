@@ -1088,6 +1088,7 @@ All problems are tried solving in the most optimal way possible.
  | [sum-of-prefix-scores-of-strings.py](Hard/sum-of-prefix-scores-of-strings.py) | O(mn) | O(mn) | <a href="https://leetcode.com/problems/sum-of-prefix-scores-of-strings/" target="_blank">Link</a>
  | [swim-in-rising-water.py](Hard/swim-in-rising-water.py) | O(n^2log n) | O(n^2) | <a href="https://leetcode.com/problems/swim-in-rising-water/" target="_blank">Link</a>
  | [text-justification.py](Hard/text-justification.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/text-justification/" target="_blank">Link</a>
+ | [total-appeal-of-a-string.py](Hard/total-appeal-of-a-string.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/total-appeal-of-a-string/" target="_blank">Link</a>
  | [total-characters-in-string-after-transformations-ii.py](Hard/total-characters-in-string-after-transformations-ii.py) | O(n + log t) | O(1) | <a href="https://leetcode.com/problems/total-characters-in-string-after-transformations-ii/" target="_blank">Link</a>
  | [total-waviness-of-numbers-in-range-ii.py](Hard/total-waviness-of-numbers-in-range-ii.py) | O(log n) | O(log n) | <a href="https://leetcode.com/problems/total-waviness-of-numbers-in-range-ii/" target="_blank">Link</a>
  | [trapping-rain-water-ii.py](Hard/trapping-rain-water-ii.py) | O(mnlog(mn)) | O(mn) | <a href="https://leetcode.com/problems/trapping-rain-water-ii/" target="_blank">Link</a>
@@ -1099,4 +1100,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Tue Dec 22 09:58:10 UTC 2026.
+Latest push from RunarFosse: Wed Dec 23 08:32:56 UTC 2026.
