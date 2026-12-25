@@ -351,6 +351,7 @@ All problems are tried solving in the most optimal way possible.
  | [bitwise-xor-of-all-pairings.py](Medium/bitwise-xor-of-all-pairings.py) | O(m + n) | O(1) | <a href="https://leetcode.com/problems/bitwise-xor-of-all-pairings/" target="_blank">Link</a>
  | [boats-to-save-people.py](Medium/boats-to-save-people.py) | O(nlog n) | O(n) | <a href="https://leetcode.com/problems/boats-to-save-people/" target="_blank">Link</a>
  | [build-an-array-with-stack-operations.py](Medium/build-an-array-with-stack-operations.py) | O(n) | O(n) | <a href="https://leetcode.com/problems/build-an-array-with-stack-operations/" target="_blank">Link</a>
+ | [bulb-switcher-ii.py](Medium/bulb-switcher-ii.py) | O(1) | O(1) | <a href="https://leetcode.com/problems/bulb-switcher-ii/" target="_blank">Link</a>
  | [bulb-switcher.py](Medium/bulb-switcher.py) | O(1) | O(1) | <a href="https://leetcode.com/problems/bulb-switcher/" target="_blank">Link</a>
  | [champagne-tower.py](Medium/champagne-tower.py) | O(mn) | O(n) | <a href="https://leetcode.com/problems/champagne-tower/" target="_blank">Link</a>
  | [cheapest-flights-within-k-stops.py](Medium/cheapest-flights-within-k-stops.py) | O(n) | O(m+n) | <a href="https://leetcode.com/problems/cheapest-flights-within-k-stops/" target="_blank">Link</a>
@@ -1101,4 +1102,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Wed Dec 23 09:20:57 UTC 2026.
+Latest push from RunarFosse: Fri Dec 25 14:15:43 UTC 2026.
