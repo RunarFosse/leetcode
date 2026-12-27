@@ -135,6 +135,7 @@ All problems are tried solving in the most optimal way possible.
  | [fruits-into-baskets-ii.py](Easy/fruits-into-baskets-ii.py) | O(n^2) | O(1) | <a href="https://leetcode.com/problems/fruits-into-baskets-ii/" target="_blank">Link</a>
  | [furthest-point-from-origin.py](Easy/furthest-point-from-origin.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/furthest-point-from-origin/" target="_blank">Link</a>
  | [gcd-of-odd-and-even-sums.py](Easy/gcd-of-odd-and-even-sums.py) | O(log n) | O(1) | <a href="https://leetcode.com/problems/gcd-of-odd-and-even-sums/" target="_blank">Link</a>
+ | [greatest-english-letter-in-upper-and-lower-case.py](Easy/greatest-english-letter-in-upper-and-lower-case.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/greatest-english-letter-in-upper-and-lower-case/" target="_blank">Link</a>
  | [guess-number-higher-or-lower.py](Easy/guess-number-higher-or-lower.py) | O(log n) | O(1) | <a href="https://leetcode.com/problems/guess-number-higher-or-lower/" target="_blank">Link</a>
  | [happy-number.py](Easy/happy-number.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/happy-number/" target="_blank">Link</a>
  | [height-checker.py](Easy/height-checker.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/height-checker/" target="_blank">Link</a>
@@ -1104,4 +1105,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sun Dec 27 11:41:23 UTC 2026.
+Latest push from RunarFosse: Sun Dec 27 14:26:06 UTC 2026.
