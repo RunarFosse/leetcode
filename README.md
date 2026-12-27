@@ -302,6 +302,7 @@ All problems are tried solving in the most optimal way possible.
  | [three-consecutive-odds.py](Easy/three-consecutive-odds.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/three-consecutive-odds/" target="_blank">Link</a>
  | [time-needed-to-buy-tickets.py](Easy/time-needed-to-buy-tickets.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/time-needed-to-buy-tickets/" target="_blank">Link</a>
  | [toggle-light-bulbs.py](Easy/toggle-light-bulbs.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/toggle-light-bulbs/" target="_blank">Link</a>
+ | [traffic-signal-color.py](Easy/traffic-signal-color.py) | O(1) | O(1) | <a href="https://leetcode.com/problems/traffic-signal-color/" target="_blank">Link</a>
  | [transformed-array.py](Easy/transformed-array.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/transformed-array/" target="_blank">Link</a>
  | [transpose-matrix.py](Easy/transpose-matrix.py) | O(mn) | O(mn) | <a href="https://leetcode.com/problems/transpose-matrix/" target="_blank">Link</a>
  | [trionic-array-i.py](Easy/trionic-array-i.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/trionic-array-i/" target="_blank">Link</a>
@@ -1103,4 +1104,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sat Dec 26 09:51:36 UTC 2026.
+Latest push from RunarFosse: Sun Dec 27 11:41:23 UTC 2026.
