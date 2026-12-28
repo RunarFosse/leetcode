@@ -687,6 +687,7 @@ All problems are tried solving in the most optimal way possible.
  | [minimum-jumps-to-reach-end-via-prime-teleportation.py](Medium/minimum-jumps-to-reach-end-via-prime-teleportation.py) | O(nlog(log(n))) | O(n) | <a href="https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/" target="_blank">Link</a>
  | [minimum-length-of-string-after-deleting-similar-ends.py](Medium/minimum-length-of-string-after-deleting-similar-ends.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/minimum-length-of-string-after-deleting-similar-ends/" target="_blank">Link</a>
  | [minimum-length-of-string-after-operations.py](Medium/minimum-length-of-string-after-operations.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/minimum-length-of-string-after-operations/" target="_blank">Link</a>
+ | [minimum-lights-to-illuminate-a-road.py](Medium/minimum-lights-to-illuminate-a-road.py) | O(n) | O(1) | <a href="https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/" target="_blank">Link</a>
  | [minimum-limit-of-balls-in-a-bag.py](Medium/minimum-limit-of-balls-in-a-bag.py) | O(nlog m) | O(1) | <a href="https://leetcode.com/problems/minimum-limit-of-balls-in-a-bag/" target="_blank">Link</a>
  | [minimum-moves-to-clean-the-classroom.py](Medium/minimum-moves-to-clean-the-classroom.py) | O(mnk2^l) | O(mnk2^l) | <a href="https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/" target="_blank">Link</a>
  | [minimum-moves-to-equal-array-elements-ii.py](Medium/minimum-moves-to-equal-array-elements-ii.py) | O(nlog n) | O(n) | <a href="https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/" target="_blank">Link</a>
@@ -1105,4 +1106,4 @@ All problems are tried solving in the most optimal way possible.
 
 
 
-Latest push from RunarFosse: Sun Dec 27 14:26:06 UTC 2026.
+Latest push from RunarFosse: Mon Dec 28 10:40:39 UTC 2026.
